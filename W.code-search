@@ -1,0 +1,1240 @@
+# Query: W
+# ContextLines: 1
+
+500 results - 18 files
+
+index.html:
+    4      <meta charset="UTF-8">
+    5:     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    6:     <title>Wispe™ — Voice Agent Framework</title>
+    7:     <meta name="description" content="Wispe™ Voice-Notizen Agent Framework — Notizen, Ideen, Meetings automatisch klassifiziert">
+    8      <link rel="preconnect" href="https://fonts.googleapis.com">
+    9      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   10:     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+   11      <link rel="stylesheet" href="src/css/variables.css">
+
+   40                  <span class="brand-icon">◆</span>
+   41:                 WISPE<span class="tm">™</span>
+   42              </h1>
+   43:             <span class="brand-sub">Agent Framework</span>
+   44          </div>
+
+   46              <button id="btnSetup" class="icon-btn" title="Setup Panel">
+   47:                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+   48                      <path d="M4 6h16M4 12h16M4 18h16"/>
+
+   51              <button id="btnQR" class="icon-btn" title="Mobile Sync">
+   52:                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+   53:                     <rect x="3" y="3" width="7" height="7" rx="1"/>
+   54:                     <rect x="14" y="3" width="7" height="7" rx="1"/>
+   55:                     <rect x="3" y="14" width="7" height="7" rx="1"/>
+   56:                     <rect x="14" y="14" width="3" height="3"/>
+   57                      <line x1="21" y1="14" x2="21" y2="21"/>
+
+   61              <button id="btnDevice" class="icon-btn" title="Audio-Gerät">
+   62:                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+   63                      <path d="M3 18v-6a9 9 0 0118 0v6"/>
+
+   72      <!-- ═══════════════════════════════════════════ -->
+   73:     <main id="canvasView">
+   74          <div id="statusArea">
+
+   77                  <span class="cat-dot"></span>
+   78:                 <span id="categoryText">Nanobot wartet...</span>
+   79              </div>
+
+  104              <button id="micBtn" aria-label="Aufnahme starten">
+  105:                 <svg id="micIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  106                      <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+
+  110                  </svg>
+  111:                 <svg id="stopIcon" class="hidden" viewBox="0 0 24 24" fill="currentColor">
+  112:                     <rect x="6" y="6" width="12" height="12" rx="2"/>
+  113                  </svg>
+
+  124                  <span class="console-key">ESC</span>
+  125:                 WISPE™ Console
+  126              </span>
+
+  130              <button class="console-tab active" data-panel="terminal">
+  131:                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16">
+  132                      <polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/>
+
+  136              <button class="console-tab" data-panel="guide">
+  137:                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16">
+  138                      <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/>
+
+  142              <button class="console-tab" data-panel="opencode">
+  143:                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16">
+  144                      <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+
+  148              <button class="console-tab" data-panel="playbook">
+  149:                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16">
+  150                      <polygon points="5 3 19 12 5 21 5 3"/>
+
+  154              <button class="console-tab" data-panel="setup">
+  155:                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16">
+  156                      <circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/>
+
+  167                      <div class="term-line system">
+  168:                         <span class="term-prompt">wispe™</span> Agent Framework v1.0 · Nanobot aktiv
+  169                      </div>
+  170                      <div class="term-line system">
+  171:                         <span class="term-prompt">wispe™</span> Bereit — Tippe 'help' für Befehle
+  172                      </div>
+  173                  </div>
+  174:                 <div class="terminal-input-row">
+  175                      <span class="term-prompt-input">❯</span>
+
+  182                  <div class="guide-content">
+  183:                     <h3>📖 Wispe™ Quick Guide</h3>
+  184                      <div class="guide-section">
+
+  196                              <li>QR-Code scannen → Mic-Freigabe auf Handy</li>
+  197:                             <li>Bluetooth-Headset wird automatisch bevorzugt</li>
+  198:                             <li>7-Tage-Daten → Auto-Sync bei WLAN</li>
+  199                          </ul>
+
+  205                              <li><kbd>Space</kbd> — Aufnahme Start/Stop</li>
+  206:                             <li><kbd>1-4</kbd> — Kategorie wechseln</li>
+  207                          </ul>
+
+  222                          <div class="code-area">
+  223:                             <pre id="codePreview"><code>// Wispe™ Agent Framework
+  224  // Nanobot Auto-Classifier
+
+  226  const CATEGORIES = {
+  227:   notiz:   { icon: '📋', label: 'Notiz',   keywords: ['todo','aufgabe','merken'] },
+  228:   idee:    { icon: '💡', label: 'Idee',    keywords: ['idee','was wäre','könnte'] },
+  229:   meeting: { icon: '🎙️', label: 'Meeting', keywords: ['treffen','call','besprochen'] },
+  230:   archiv:  { icon: '📦', label: 'Archiv',  keywords: [] }
+  231  };
+
+  234    for (const [cat, data] of Object.entries(CATEGORIES)) {
+  235:     if (data.keywords.some(k => transcript.toLowerCase().includes(k))) {
+  236        return cat;
+
+  264                              </div>
+  265:                             <p>7 Tage intern · WLAN → Supabase/DuckDB · 30T → Archiv</p>
+  266                          </div>
+
+  288                              </div>
+  289:                             <p>Google Apps Script ⟷ Wispe — Daten in beide Richtungen</p>
+  290                          </div>
+
+  364                          <label for="supaKey">Anon Key</label>
+  365:                         <input type="password" id="supaKey" placeholder="eyJhbGciOi..." spellcheck="false">
+  366                      </div>
+
+  374                              <strong>SQL Template — Grundausstattung:</strong>
+  375:                             <pre><code>CREATE TABLE wispe_notes (
+  376    id uuid DEFAULT gen_random_uuid() PRIMARY KEY,
+
+  381    device TEXT DEFAULT 'desktop',
+  382:   created_at TIMESTAMPTZ DEFAULT now(),
+  383:   opened_at TIMESTAMPTZ DEFAULT now(),
+  384    archived_at TIMESTAMPTZ,
+
+  387  
+  388: ALTER TABLE wispe_notes ENABLE ROW LEVEL SECURITY;
+  389: CREATE INDEX idx_opened ON wispe_notes(opened_at);
+  390: CREATE INDEX idx_category ON wispe_notes(category);</code></pre>
+  391                          </div>
+
+  394                              <ol>
+  395:                                 <li>Dashboard → New Project → Frankfurt</li>
+  396                                  <li>SQL Editor → Template einfügen → Run</li>
+
+  415                          <label for="manusApi">API Key</label>
+  416:                         <input type="password" id="manusApi" placeholder="manus_xxxxxxxxx" spellcheck="false">
+  417                      </div>
+
+  419                          <label for="manusModel">Model Name</label>
+  420:                         <input type="text" id="manusModel" placeholder="z.B. manus-1-preview" spellcheck="false">
+  421                      </div>
+
+  423                          <label for="manusSpeech">Sprachchat Endpoint</label>
+  424:                         <input type="url" id="manusSpeech" placeholder="wss://manus.api/v1/speech" spellcheck="false">
+  425                      </div>
+
+  442                          <label for="assistApi">API Key</label>
+  443:                         <input type="password" id="assistApi" placeholder="sk-xxxxxxxxx" spellcheck="false">
+  444                      </div>
+
+  450                          <label for="assistSpeech">Sprachchat Endpoint</label>
+  451:                         <input type="url" id="assistSpeech" placeholder="wss://api.example.com/v1/realtime" spellcheck="false">
+  452                      </div>
+
+  471                      </div>
+  472:                     <p class="field-hint">Keine Modellauswahl — ONTHERUN™ routet automatisch.</p>
+  473                      <div class="field-actions">
+
+  488                      <button class="btn-google" id="btnGoogleLogin">
+  489:                         <svg viewBox="0 0 24 24" width="18" height="18"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+  490                          Mit Google anmelden
+
+  492                      <div id="googleTokenInfo" class="token-info hidden">
+  493:                         <div class="token-row">
+  494                              <span class="token-label">Token</span>
+
+  496                          </div>
+  497:                         <div class="token-row">
+  498                              <span class="token-label">Refresh</span>
+
+  500                          </div>
+  501:                         <div class="token-row">
+  502                              <span class="token-label">AppScript</span>
+
+  506                      <div class="field-group">
+  507:                         <label for="appscriptUrl">AppScript Web-App URL</label>
+  508                          <input type="url" id="appscriptUrl" placeholder="https://script.google.com/macros/s/.../exec" spellcheck="false">
+
+  525                              <div class="agent-desc">Auto-Klassifikation</div>
+  526:                             <label class="switch"><input type="checkbox" id="nanobotToggle" checked><span class="slider"></span></label>
+  527                          </div>
+
+  530                              <div class="agent-desc">6-Phasen Executor</div>
+  531:                             <label class="switch"><input type="checkbox" id="ralphToggle"><span class="slider"></span></label>
+  532                          </div>
+
+  535                              <div class="agent-desc">Guardian Agent</div>
+  536:                             <label class="switch"><input type="checkbox" id="jamesToggle"><span class="slider"></span></label>
+  537                          </div>
+
+  550                  <div class="section-body collapsed" id="bodyUserrules">
+  551:                     <p class="field-hint">Eigene Regeln für die Wispe™ Engine definieren:</p>
+  552                      <div class="field-group">
+
+  572  category    — notiz | idee | meeting | lead | archiv
+  573: keywords    — Array der erkannten Schlüsselwörter
+  574  device      — desktop | mobile | bluetooth
+
+  592                      <div class="agent-grid">
+  593:                         <div class="agent-card"><div class="agent-name">🟢 Groq</div><div class="agent-desc">Free Tier · Llama 3, Mixtral</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  594:                         <div class="agent-card"><div class="agent-name">🟢 Together.ai</div><div class="agent-desc">Free Credits · 200+ Modelle</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  595:                         <div class="agent-card"><div class="agent-name">🟢 OpenRouter</div><div class="agent-desc">Free Tier · Multi-Provider</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  596:                         <div class="agent-card"><div class="agent-name">🟡 Mistral</div><div class="agent-desc">Free API · Mistral Large</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  597:                         <div class="agent-card"><div class="agent-name">🟡 Cerebras</div><div class="agent-desc">Free · Schnellste Inferenz</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  598:                         <div class="agent-card"><div class="agent-name">🔵 Deepseek</div><div class="agent-desc">Günstig · Deepseek-V3</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  599                      </div>
+
+  601                      <div class="agent-grid">
+  602:                         <div class="agent-card"><div class="agent-name">🦆 DuckDB</div><div class="agent-desc">Lokal · Analytics · Free</div><label class="switch"><input type="checkbox" checked><span class="slider"></span></label></div>
+  603:                         <div class="agent-card"><div class="agent-name">🟢 Supabase</div><div class="agent-desc">Postgres · Free Tier 500MB</div><label class="switch"><input type="checkbox" checked><span class="slider"></span></label></div>
+  604:                         <div class="agent-card"><div class="agent-name">🔥 Firebase</div><div class="agent-desc">Google · Realtime · Free</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  605:                         <div class="agent-card"><div class="agent-name">🧊 Turso</div><div class="agent-desc">libSQL · Edge · Free Tier</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  606:                         <div class="agent-card"><div class="agent-name">🍃 MongoDB</div><div class="agent-desc">Atlas Free 512MB</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  607:                         <div class="agent-card"><div class="agent-name">🐘 Neon</div><div class="agent-desc">Serverless Postgres · Free</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  608                      </div>
+
+  618                          <label>API Key</label>
+  619:                         <input type="password" placeholder="sk-..." spellcheck="false">
+  620                      </div>
+
+  635                  <div class="section-body collapsed" id="bodyMcpstore">
+  636:                     <p class="field-hint">Model Context Protocol — gängige Server zur Auswahl:</p>
+  637                      <div class="agent-grid">
+  638:                         <div class="agent-card"><div class="agent-name">📂 Filesystem</div><div class="agent-desc">Dateien lesen/schreiben</div><label class="switch"><input type="checkbox" checked><span class="slider"></span></label></div>
+  639:                         <div class="agent-card"><div class="agent-name">🐙 GitHub</div><div class="agent-desc">Repos, Issues, PRs</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  640:                         <div class="agent-card"><div class="agent-name">🌐 Brave Search</div><div class="agent-desc">Web-Suche</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  641:                         <div class="agent-card"><div class="agent-name">🧠 Memory</div><div class="agent-desc">Persistentes Gedächtnis</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  642:                         <div class="agent-card"><div class="agent-name">🐘 PostgreSQL</div><div class="agent-desc">DB-Zugriff via MCP</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  643:                         <div class="agent-card"><div class="agent-name">🔴 ONTHERUN™</div><div class="agent-desc">DkZ-MCP Server</div><label class="switch"><input type="checkbox" checked><span class="slider"></span></label></div>
+  644:                         <div class="agent-card"><div class="agent-name">📊 Google Drive</div><div class="agent-desc">App Data Folder</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  645:                         <div class="agent-card"><div class="agent-name">🔧 Sequential</div><div class="agent-desc">Thinking / Chain</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  646:                         <div class="agent-card"><div class="agent-name">🐳 Docker</div><div class="agent-desc">Container-Steuerung</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  647                      </div>
+
+  666                  <div class="section-body collapsed" id="bodyDocker">
+  667:                     <p class="field-hint">Vorinstallierte Container-Tools zur Auswahl:</p>
+  668                      <div class="agent-grid">
+  669:                         <div class="agent-card"><div class="agent-name">🦙 Ollama</div><div class="agent-desc">Lokale LLMs (Llama, Gemma)</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  670:                         <div class="agent-card"><div class="agent-name">🔍 Whisper</div><div class="agent-desc">OpenAI Speech-to-Text</div><label class="switch"><input type="checkbox" checked><span class="slider"></span></label></div>
+  671:                         <div class="agent-card"><div class="agent-name">📡 n8n</div><div class="agent-desc">Workflow Automation</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  672:                         <div class="agent-card"><div class="agent-name">🗄️ Supabase</div><div class="agent-desc">Self-hosted (Docker)</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  673:                         <div class="agent-card"><div class="agent-name">🦆 DuckDB</div><div class="agent-desc">Analytics Engine</div><label class="switch"><input type="checkbox" checked><span class="slider"></span></label></div>
+  674:                         <div class="agent-card"><div class="agent-name">🔒 Vault</div><div class="agent-desc">HashiCorp Secrets</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  675:                         <div class="agent-card"><div class="agent-name">📊 Grafana</div><div class="agent-desc">Monitoring Dashboard</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  676:                         <div class="agent-card"><div class="agent-name">🧊 Iceberg</div><div class="agent-desc">Apache Table Format</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  677:                         <div class="agent-card"><div class="agent-name">🤖 OpenManus</div><div class="agent-desc">Agent Container</div><label class="switch"><input type="checkbox"><span class="slider"></span></label></div>
+  678                      </div>
+
+  696                      <div class="cost-table" style="font-family:var(--font-mono);font-size:var(--fs-xs);color:var(--text-secondary)">
+  697:                         <div style="display:grid;grid-template-columns:1fr 80px 80px;gap:4px;padding:4px 0;border-bottom:1px solid var(--border);color:var(--text-primary);font-weight:600">
+  698                              <span>Modell</span><span>Input</span><span>Output</span>
+
+  700                          <div style="display:grid;grid-template-columns:1fr 80px 80px;gap:4px;padding:6px 0;border-bottom:1px solid var(--border)">
+  701:                             <span>GPT-4o</span><span style="color:var(--yellow)">$2.50</span><span style="color:var(--yellow)">$10.00</span>
+  702                          </div>
+
+  706                          <div style="display:grid;grid-template-columns:1fr 80px 80px;gap:4px;padding:6px 0;border-bottom:1px solid var(--border)">
+  707:                             <span>Gemini 2.5 Pro</span><span style="color:var(--yellow)">$1.25</span><span style="color:var(--yellow)">$10.00</span>
+  708                          </div>
+
+  712                          <div style="display:grid;grid-template-columns:1fr 80px 80px;gap:4px;padding:6px 0;border-bottom:1px solid var(--border)">
+  713:                             <span>Claude 3.5 Sonnet</span><span style="color:var(--yellow)">$3.00</span><span style="color:var(--yellow)">$15.00</span>
+  714                          </div>
+
+  721                          <div style="display:grid;grid-template-columns:1fr 80px 80px;gap:4px;padding:6px 0;border-bottom:1px solid var(--border)">
+  722:                             <span>Mistral Large</span><span style="color:var(--yellow)">$2.00</span><span style="color:var(--yellow)">$6.00</span>
+  723                          </div>
+
+  760                          <a href="https://github.com/mannaandpoem/OpenManus" target="_blank" class="btn-link">↗ OpenManus GitHub</a>
+  761:                         <a href="https://n8n.io" target="_blank" class="btn-link">↗ n8n Workflow Automation</a>
+  762                          <a href="https://ollama.com" target="_blank" class="btn-link">↗ Ollama (Local LLMs)</a>
+
+  767                      <div style="display:flex;flex-direction:column;gap:6px">
+  768:                         <a href="#" class="btn-link">📂 REGELWERK.md</a>
+  769                          <a href="#" class="btn-link">📐 BLAUPAUSE.md</a>
+
+  788              <div id="qrCodeBox" class="qr-box"></div>
+  789:             <p class="modal-hint">Mic wird automatisch angefragt · Bluetooth bevorzugt</p>
+  790          </div>
+
+  796              <h2>🎧 Audio-Gerät</h2>
+  797:             <p class="modal-sub">Mikrofon / Bluetooth Headset wählen</p>
+  798              <div id="deviceList" class="device-list">
+  799:                 <div class="device-placeholder">Auf Berechtigung warten...</div>
+  800              </div>
+
+  808              <button class="modal-close" id="rulesClose">&times;</button>
+  809:             <h2>📐 Wispe-Regeln</h2>
+  810              <div class="rules-section">
+
+  822                      <div class="tl-item"><span class="tl-time">30T</span><span class="tl-desc">Aktiv</span></div>
+  823:                     <div class="tl-arrow">→</div>
+  824                      <div class="tl-item"><span class="tl-time">+3M</span><span class="tl-desc">Archiv</span></div>
+  825:                     <div class="tl-arrow">→</div>
+  826                      <div class="tl-item"><span class="tl-time">∞</span><span class="tl-desc">Cloud</span></div>
+
+  832                      <div class="tl-item"><span class="tl-time">7T</span><span class="tl-desc">Intern</span></div>
+  833:                     <div class="tl-arrow">→</div>
+  834                      <div class="tl-item"><span class="tl-time">30T</span><span class="tl-desc">Link</span></div>
+  835:                     <div class="tl-arrow">→</div>
+  836                      <div class="tl-item"><span class="tl-time">+3M</span><span class="tl-desc">Cloud</span></div>
+
+  840      </div>
+  841:     <button id="btnRules" class="rules-toggle" title="Wispe-Regeln">
+  842:         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+  843      </button>
+
+src\css\animations.css:
+   1  /* ═══════════════════════════════════════════════ */
+   2: /* WISPE™ — Animations                            */
+   3  /* ═══════════════════════════════════════════════ */
+
+  14  
+  15: @keyframes fadeSlideDown {
+  16      from { opacity: 0; transform: translateY(-12px); }
+
+src\css\base.css:
+    1  /* ═══════════════════════════════════════════════ */
+    2: /* WISPE™ — Base Reset & Global Styles            */
+    3  /* ═══════════════════════════════════════════════ */
+
+   11  html, body {
+   12:     width: 100%;
+   13      height: 100%;
+   14:     overflow: hidden;
+   15      font-family: var(--font-ui);
+
+   18      background: var(--bg);
+   19:     -webkit-font-smoothing: antialiased;
+   20      -moz-osx-font-smoothing: grayscale;
+   21:     -webkit-tap-highlight-color: transparent;
+   22      user-select: none;
+
+   41      outline: none;
+   42:     -webkit-tap-highlight-color: transparent;
+   43  }
+
+   53      outline: none;
+   54:     width: 100%;
+   55:     transition: border-color var(--duration-fast) ease, box-shadow var(--duration-fast) ease;
+   56  }
+
+   59      border-color: var(--accent);
+   60:     box-shadow: 0 0 0 3px var(--accent-dim);
+   61  }
+
+   76      padding: var(--sp-md);
+   77:     overflow-x: auto;
+   78      line-height: 1.6;
+
+   90      border-radius: 4px;
+   91:     box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+   92  }
+
+   95      font-size: var(--fs-lg);
+   96:     font-weight: 700;
+   97      letter-spacing: -0.02em;
+
+  101      font-size: var(--fs-base);
+  102:     font-weight: 600;
+  103      color: var(--text-secondary);
+
+  110      font-size: var(--fs-sm);
+  111:     font-weight: 600;
+  112      color: var(--text-secondary);
+
+  136  /* Scrollbar */
+  137: ::-webkit-scrollbar {
+  138:     width: 5px;
+  139  }
+  140: ::-webkit-scrollbar-track {
+  141      background: transparent;
+  142  }
+  143: ::-webkit-scrollbar-thumb {
+  144      background: var(--border-hover);
+
+  146  }
+  147: ::-webkit-scrollbar-thumb:hover {
+  148      background: var(--text-muted);
+
+  158      font-size: var(--fs-sm);
+  159:     font-weight: 600;
+  160      color: #fff;
+
+  169      background: #e01845;
+  170:     box-shadow: var(--shadow-accent);
+  171      transform: translateY(-1px);
+
+  180      font-size: var(--fs-sm);
+  181:     font-weight: 500;
+  182      color: var(--text-secondary);
+
+  197      color: var(--accent);
+  198:     font-weight: 500;
+  199  }
+
+  204      backdrop-filter: blur(var(--glass-blur));
+  205:     -webkit-backdrop-filter: blur(var(--glass-blur));
+  206      border: 1px solid var(--glass-border);
+  207      border-radius: var(--radius-lg);
+  208:     box-shadow: var(--shadow-lg);
+  209  }
+
+  217      font-size: var(--fs-sm);
+  218:     font-weight: 600;
+  219      color: var(--text-primary);
+
+  231  
+  232: /* Switch Toggle */
+  233: .switch {
+  234      position: relative;
+  235      display: inline-block;
+  236:     width: 40px;
+  237      height: 22px;
+
+  240  
+  241: .switch input { opacity: 0; width: 0; height: 0; }
+  242  
+  243: .switch .slider {
+  244      position: absolute;
+
+  252  
+  253: .switch .slider::before {
+  254      content: '';
+  255      position: absolute;
+  256:     width: 16px;
+  257      height: 16px;
+
+  264  
+  265: .switch input:checked + .slider {
+  266      background: var(--accent-dim);
+
+  269  
+  270: .switch input:checked + .slider::before {
+  271      transform: translateX(18px);
+
+src\css\canvas.css:
+    1  /* ═══════════════════════════════════════════════ */
+    2: /* WISPE™ — Background Canvas & Particles         */
+    3  /* ═══════════════════════════════════════════════ */
+
+    8      top: 0; left: 0;
+    9:     width: 100%;
+   10      height: 100%;
+
+   23  /* Main content area */
+   24: #canvasView {
+   25      position: fixed;
+   26      top: 0; left: 0;
+   27:     width: 100%;
+   28      height: 100%;
+
+   32  
+   33: #canvasView > * {
+   34      pointer-events: auto;
+
+   49      font-size: var(--fs-md);
+   50:     font-weight: 600;
+   51      color: var(--text-primary);
+
+   68  .cat-dot {
+   69:     width: 6px;
+   70      height: 6px;
+
+   77      background: var(--green);
+   78:     box-shadow: 0 0 8px var(--green);
+   79  }
+
+   91      display: block;
+   92:     width: 3px;
+   93      height: 4px;
+
+  117      font-size: var(--fs-sm);
+  118:     font-weight: 500;
+  119      color: var(--text-secondary);
+
+  152      z-index: var(--z-content);
+  153:     animation: fadeSlideDown var(--duration-normal) var(--ease-out);
+  154  }
+
+  156  .rec-dot {
+  157:     width: 8px;
+  158      height: 8px;
+
+  166      font-size: var(--fs-sm);
+  167:     font-weight: 500;
+  168      color: var(--accent);
+
+  171  
+  172: @media (max-width: 640px) {
+  173      #statusArea {
+
+  180          left: var(--sp-md);
+  181:         flex-wrap: wrap;
+  182      }
+
+src\css\mic-button.css:
+    1  /* ═══════════════════════════════════════════════ */
+    2: /* WISPE™ — MIC BUTTON (Bottom Right)             */
+    3  /* ═══════════════════════════════════════════════ */
+
+    8      right: var(--mic-right);
+    9:     width: var(--mic-size);
+   10      height: var(--mic-size);
+
+   18      position: relative;
+   19:     width: var(--mic-size);
+   20      height: var(--mic-size);
+
+   27      transition: all var(--duration-normal) var(--ease-out);
+   28:     box-shadow:
+   29          0 0 0 1px rgba(255,255,255,0.04),
+   30:         var(--shadow-md),
+   31          inset 0 1px 0 rgba(255,255,255,0.06);
+
+   36  #micBtn svg {
+   37:     width: 32px;
+   38      height: 32px;
+
+   43      border-color: var(--accent);
+   44:     box-shadow:
+   45          0 0 0 1px var(--accent),
+   46          0 0 30px var(--accent-dim),
+   47:         var(--shadow-md),
+   48          inset 0 1px 0 rgba(255,255,255,0.06);
+
+   63      background: radial-gradient(circle at 35% 35%, #2a0a14, #150510);
+   64:     box-shadow:
+   65          0 0 0 2px var(--accent),
+   66:         0 0 40px var(--accent-glow),
+   67:         var(--shadow-lg),
+   68          inset 0 1px 0 rgba(250, 30, 78, 0.1);
+
+   87      top: 50%; left: 50%;
+   88:     width: var(--mic-size);
+   89      height: var(--mic-size);
+
+  124      position: absolute;
+  125:     width: 100%;
+  126      height: 100%;
+  127      border-radius: 50%;
+  128:     background: radial-gradient(circle, var(--accent-glow), transparent 70%);
+  129      opacity: 0;
+
+  136  
+  137: /* Subtle glow behind the button */
+  138  #micContainer::before {
+
+  140      position: absolute;
+  141:     width: 140%;
+  142      height: 140%;
+
+  145      opacity: 0;
+  146:     transition: opacity var(--duration-slow) var(--ease-out);
+  147      z-index: 0;
+
+src\css\modals.css:
+   1  /* ═══════════════════════════════════════════════ */
+   2: /* WISPE™ — Modals (QR, Device)                   */
+   3  /* ═══════════════════════════════════════════════ */
+
+   7      top: 0; left: 0;
+   8:     width: 100%;
+   9      height: 100%;
+
+  19      top: 0; left: 0;
+  20:     width: 100%;
+  21      height: 100%;
+
+  27      position: relative;
+  28:     width: 90%;
+  29:     max-width: 400px;
+  30      padding: var(--sp-xl);
+
+  53      right: var(--sp-md);
+  54:     width: 32px;
+  55      height: 32px;
+
+  77      justify-content: center;
+  78:     width: 200px;
+  79      height: 200px;
+
+  86  .qr-box canvas {
+  87:     width: 100% !important;
+  88      height: 100% !important;
+
+src\css\rules-panel.css:
+    1  /* ═══════════════════════════════════════════════ */
+    2: /* WISPE™ — Rules Panel & Toggle                  */
+    3  /* ═══════════════════════════════════════════════ */
+
+    7      top: 0; left: 0;
+    8:     width: 100%;
+    9      height: 100%;
+
+   20      position: relative;
+   21:     width: 90%;
+   22:     max-width: 520px;
+   23      max-height: 80vh;
+   24:     overflow-y: auto;
+   25      padding: var(--sp-xl);
+
+   79      justify-content: center;
+   80:     flex-wrap: wrap;
+   81  }
+
+   91      border-radius: var(--radius-sm);
+   92:     min-width: 70px;
+   93  }
+
+   97      font-size: var(--fs-sm);
+   98:     font-weight: 600;
+   99      color: var(--accent);
+
+  106  
+  107: .tl-arrow {
+  108      color: var(--text-muted);
+
+  116      left: var(--sp-lg);
+  117:     width: 36px;
+  118      height: 36px;
+
+  131  .rules-toggle svg {
+  132:     width: 16px;
+  133      height: 16px;
+
+  140  
+  141: @media (max-width: 640px) {
+  142      .rule-grid {
+
+src\css\setup-panel.css:
+    1  /* ═══════════════════════════════════════════════ */
+    2: /* WISPE™ — Setup Panel (Slide-in Right)          */
+    3  /* ═══════════════════════════════════════════════ */
+
+    8      right: 0;
+    9:     width: 420px;
+   10:     max-width: 100%;
+   11      height: 100%;
+
+   18      animation: slideInRight var(--duration-normal) var(--ease-out);
+   19:     box-shadow: -10px 0 40px rgba(0, 0, 0, 0.4);
+   20  }
+
+   24      align-items: center;
+   25:     justify-content: space-between;
+   26      padding: var(--sp-lg);
+
+   32      flex: 1;
+   33:     overflow-y: auto;
+   34      padding: var(--sp-md);
+
+   41      border-radius: var(--radius-md);
+   42:     overflow: hidden;
+   43      transition: border-color var(--duration-fast) ease;
+
+   70      font-size: var(--fs-sm);
+   71:     font-weight: 600;
+   72      color: var(--text-primary);
+
+   93      transition: transform var(--duration-fast) ease;
+   94:     font-weight: 300;
+   95  }
+
+  120      font-size: var(--fs-xs);
+  121:     font-weight: 600;
+  122      color: var(--text-secondary);
+
+  187  
+  188: .token-row {
+  189      display: flex;
+  190      align-items: center;
+  191:     justify-content: space-between;
+  192  }
+
+  196      color: var(--text-muted);
+  197:     font-weight: 600;
+  198      text-transform: uppercase;
+
+  203      color: var(--green);
+  204:     max-width: 180px;
+  205:     overflow: hidden;
+  206:     text-overflow: ellipsis;
+  207  }
+
+  210      font-size: var(--fs-xs);
+  211:     color: var(--yellow);
+  212  }
+
+  242      font-size: var(--fs-sm);
+  243:     font-weight: 600;
+  244:     white-space: nowrap;
+  245  }
+
+  253  /* Mobile */
+  254: @media (max-width: 640px) {
+  255      .setup-panel {
+  256:         width: 100%;
+  257      }
+
+src\css\topbar.css:
+    1  /* ═══════════════════════════════════════════════ */
+    2: /* WISPE™ — Top Bar                               */
+    3  /* ═══════════════════════════════════════════════ */
+
+   10      align-items: center;
+   11:     justify-content: space-between;
+   12      padding: 0 var(--sp-lg);
+
+   14      backdrop-filter: blur(12px);
+   15:     -webkit-backdrop-filter: blur(12px);
+   16      border-bottom: 1px solid var(--border);
+
+   49      font-size: var(--fs-md);
+   50:     font-weight: 800;
+   51      letter-spacing: 0.15em;
+
+   63      vertical-align: super;
+   64:     font-weight: 400;
+   65  }
+
+   69      color: var(--text-muted);
+   70:     font-weight: 400;
+   71      letter-spacing: 0.08em;
+
+   86  .pulse-dot {
+   87:     width: 6px;
+   88      height: 6px;
+
+   90      background: var(--green);
+   91:     box-shadow: 0 0 6px var(--green);
+   92      animation: dotPulse 2s ease infinite;
+
+  102      color: var(--text-secondary);
+  103:     font-weight: 500;
+  104  }
+
+  112      border-radius: 3px;
+  113:     font-weight: 500;
+  114      letter-spacing: 0.05em;
+
+  118  .icon-btn {
+  119:     width: 36px;
+  120      height: 36px;
+
+  130  .icon-btn svg {
+  131:     width: 18px;
+  132      height: 18px;
+
+  145  /* Mobile */
+  146: @media (max-width: 640px) {
+  147      #topBar {
+
+src\css\variables.css:
+   1  /* ═══════════════════════════════════════════════ */
+   2: /* WISPE™ — CSS Design Tokens (DkZ™ System)       */
+   3  /* ═══════════════════════════════════════════════ */
+
+   8      --accent-dim: rgba(250, 30, 78, 0.15);
+   9:     --accent-glow: rgba(250, 30, 78, 0.4);
+  10      --bg: #060608;
+
+  15      --green-dim: rgba(0, 255, 136, 0.12);
+  16:     --yellow: #ffb800;
+  17:     --yellow-dim: rgba(255, 184, 0, 0.12);
+  18      --red: #ff3b5c;
+
+  35  
+  36:     /* Shadows */
+  37:     --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  38:     --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.4);
+  39:     --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.5);
+  40:     --shadow-accent: 0 0 30px rgba(250, 30, 78, 0.2);
+  41  
+
+  72      --duration-normal: 300ms;
+  73:     --duration-slow: 500ms;
+  74  
+
+  93  /* Mobile adjustments */
+  94: @media (max-width: 640px) {
+  95      :root {
+
+src\js\app.js:
+    1  /* ═══════════════════════════════════════════════ */
+    2: /* WISPE™ — Main App Controller                   */
+    3  /* ═══════════════════════════════════════════════ */
+
+   34                  // Stop
+   35:                 const blob = await MicEngine.stopRecording();
+   36                  micBtn.classList.remove('recording');
+
+   54                          document.querySelector('.cat-dot')?.classList.remove('active');
+   55:                         document.getElementById('categoryText').textContent = 'Nanobot wartet...';
+   56                      }, 3000);
+
+   59                  // Start
+   60:                 const micOK = await MicEngine.requestMic(MicEngine.selectedDeviceId);
+   61                  if (!micOK) {
+
+   71                  // Try auto-select Bluetooth
+   72:                 await DeviceManager.enumerate();
+   73                  DeviceManager.autoSelectBluetooth();
+
+  136      function initKeyboardShortcuts() {
+  137:         document.addEventListener('keydown', (e) => {
+  138              // Don't trigger if typing in an input
+
+  146  
+  147:             // 1-4 — category switch
+  148              if (['1', '2', '3', '4'].includes(e.key) && !ConsoleBar.isOpen) {
+
+src\js\modules\canvas-bg.js:
+    1  /* ═══════════════════════════════════════════════ */
+    2: /* WISPE™ — Immersive Canvas Engine               */
+    3  /* Full-Screen Canvas Rendering                   */
+
+   30      class Particle {
+   31:         constructor(w, h) {
+   32:             this.reset(w, h);
+   33          }
+   34:         reset(w, h) {
+   35:             this.x = Math.random() * w;
+   36              this.y = Math.random() * h;
+
+   45          }
+   46:         update(w, h, t) {
+   47              this.x += this.vx;
+
+   51  
+   52:             // Subtle gravitational pull towards center when recording
+   53              if (isRecording) {
+
+   77  
+   78:             // Wrap edges
+   79:             if (this.x < -10) this.x = w + 10;
+   80:             if (this.x > w + 10) this.x = -10;
+   81              if (this.y < -10) this.y = h + 10;
+
+   83  
+   84:             // Dampen speed when not recording
+   85              if (!isRecording) {
+
+   99      class FloatingRing {
+  100:         constructor(w, h) {
+  101:             this.x = Math.random() * w;
+  102              this.y = Math.random() * h;
+
+  110          }
+  111:         update(w, h) {
+  112              this.x += this.vx;
+
+  115              this.dashOffset += 0.3;
+  116:             if (this.x < -100) this.x = w + 100;
+  117:             if (this.x > w + 100) this.x = -100;
+  118              if (this.y < -100) this.y = h + 100;
+
+  128  
+  129:         // Hide grid canvas — we draw everything on one canvas
+  130          const gridCanvas = document.getElementById('gridCanvas');
+
+  133          resize();
+  134:         window.addEventListener('resize', resize);
+  135          document.addEventListener('mousemove', (e) => {
+
+  146          if (micBtn) {
+  147:             const observer = new MutationObserver(() => {
+  148                  isRecording = micBtn.classList.contains('recording');
+
+  156      function resize() {
+  157:         const dpr = window.devicePixelRatio || 1;
+  158:         const w = window.innerWidth;
+  159:         const h = window.innerHeight;
+  160:         canvas.width = w * dpr;
+  161          canvas.height = h * dpr;
+  162:         canvas.style.width = w + 'px';
+  163          canvas.style.height = h + 'px';
+
+  171              const r = mic.getBoundingClientRect();
+  172:             micX = r.left + r.width / 2;
+  173              micY = r.top + r.height / 2;
+  174          } else {
+  175:             micX = window.innerWidth - 80;
+  176:             micY = window.innerHeight - 80;
+  177          }
+
+  181          particles = [];
+  182:         const w = window.innerWidth;
+  183:         const h = window.innerHeight;
+  184          for (let i = 0; i < CONFIG.particleCount; i++) {
+  185:             particles.push(new Particle(w, h));
+  186          }
+
+  190          rings = [];
+  191:         const w = window.innerWidth;
+  192:         const h = window.innerHeight;
+  193          for (let i = 0; i < CONFIG.ringCount; i++) {
+  194:             rings.push(new FloatingRing(w, h));
+  195          }
+
+  197  
+  198:     // ─── Main Draw Loop ───
+  199      function animate() {
+  200:         const w = window.innerWidth;
+  201:         const h = window.innerHeight;
+  202          time += 0.005;
+  203  
+  204:         ctx.clearRect(0, 0, w, h);
+  205  
+  206:         drawGrid(w, h);
+  207:         drawNebula(w, h);
+  208:         drawRings(w, h);
+  209:         drawConnections(w, h);
+  210:         drawParticles(w, h);
+  211:         drawOrbs(w, h);
+  212:         drawMicGlow(w, h);
+  213:         if (isRecording) drawRecordingWaves(w, h);
+  214  
+
+  218      // ─── Grid ───
+  219:     function drawGrid(w, h) {
+  220          const step = CONFIG.gridSpacing;
+  221:         const wave = Math.sin(time * 0.5) * 0.008;
+  222:         ctx.strokeStyle = `rgba(255, 255, 255, ${CONFIG.gridOpacity + wave})`;
+  223:         ctx.lineWidth = 0.5;
+  224  
+  225:         for (let x = 0; x <= w; x += step) {
+  226              ctx.beginPath();
+
+  233              ctx.moveTo(0, y);
+  234:             ctx.lineTo(w, y);
+  235              ctx.stroke();
+
+  239      // ─── Nebula (subtle color clouds) ───
+  240:     function drawNebula(w, h) {
+  241          for (let i = 0; i < CONFIG.nebulaNodes; i++) {
+  242:             const nx = w * (0.1 + 0.8 * ((Math.sin(time * 0.3 + i * 1.7) + 1) / 2));
+  243              const ny = h * (0.1 + 0.8 * ((Math.cos(time * 0.2 + i * 2.3) + 1) / 2));
+
+  255              ctx.fillStyle = grad;
+  256:             ctx.fillRect(0, 0, w, h);
+  257          }
+
+  260      // ─── Floating Rings ───
+  261:     function drawRings(w, h) {
+  262          rings.forEach(ring => {
+  263:             ring.update(w, h);
+  264              ctx.save();
+
+  269              ctx.strokeStyle = `rgba(${CONFIG.accentR}, ${CONFIG.accentG}, ${CONFIG.accentB}, ${ring.opacity})`;
+  270:             ctx.lineWidth = 1.5;
+  271              ctx.setLineDash([6, 10]);
+
+  279      // ─── Particles ───
+  280:     function drawParticles(w, h) {
+  281          particles.forEach(p => {
+  282:             p.update(w, h, time);
+  283              ctx.beginPath();
+
+  291  
+  292:             // Glow layer
+  293              if (p.size > 1.5) {
+
+  302      // ─── Connections ───
+  303:     function drawConnections(w, h) {
+  304          const maxDist = CONFIG.connectionDist;
+
+  315                      ctx.strokeStyle = `rgba(${CONFIG.accentR}, ${CONFIG.accentG}, ${CONFIG.accentB}, ${alpha})`;
+  316:                     ctx.lineWidth = 0.8;
+  317                      ctx.stroke();
+
+  322  
+  323:     // ─── Floating Orbs (big ambient glows) ───
+  324:     function drawOrbs(w, h) {
+  325          for (let i = 0; i < CONFIG.orbCount; i++) {
+  326:             const ox = w * (0.1 + 0.8 * ((Math.sin(time * 0.15 + i * 1.1) + 1) / 2));
+  327              const oy = h * (0.1 + 0.8 * ((Math.cos(time * 0.12 + i * 1.5) + 1) / 2));
+
+  339  
+  340:     // ─── Mic Button Glow ───
+  341:     function drawMicGlow(w, h) {
+  342          updateMicPosition();
+  343  
+  344:         // Constant ambient glow
+  345          const baseR = isRecording ? 140 : 80;
+
+  366                  ctx.strokeStyle = `rgba(${CONFIG.accentR}, ${CONFIG.accentG}, ${CONFIG.accentB}, ${alpha})`;
+  367:                 ctx.lineWidth = 1.5;
+  368                  ctx.stroke();
+
+  372  
+  373:     // ─── Recording Sound Waves ───
+  374:     function drawRecordingWaves(w, h) {
+  375          const cx = micX;
+
+  379          ctx.strokeStyle = `rgb(${CONFIG.accentR}, ${CONFIG.accentG}, ${CONFIG.accentB})`;
+  380:         ctx.lineWidth = 1;
+  381  
+  382:         for (let wave = 0; wave < 3; wave++) {
+  383              ctx.beginPath();
+  384:             const waveR = 70 + wave * 50;
+  385              for (let angle = 0; angle < Math.PI * 2; angle += 0.05) {
+  386:                 const noise = Math.sin(angle * 8 + time * 10 + wave) * (3 + wave * 3);
+  387:                 const r = waveR + noise;
+  388                  const px = cx + Math.cos(angle) * r;
+
+  405          cancelAnimationFrame(animFrame);
+  406:         window.removeEventListener('resize', resize);
+  407      }
+
+src\js\modules\console-bar.js:
+    1  /* ═══════════════════════════════════════════════ */
+    2: /* WISPE™ — Console Bar (ESC)                     */
+    3  /* ═══════════════════════════════════════════════ */
+
+    8          help: () => [
+    9:             { type: 'accent', text: '── Wispe™ Befehle ──' },
+   10              { type: 'system', text: 'help          — Diese Hilfe anzeigen' },
+
+   16              { type: 'system', text: 'setup         — Setup Panel öffnen' },
+   17:             { type: 'system', text: 'rules         — Wispe-Regeln anzeigen' },
+   18              { type: 'system', text: 'nanobot       — Nanobot Status' },
+
+   38          devices: () => {
+   39:             DeviceManager.show();
+   40              return [{ type: 'system', text: 'Geräte-Dialog geöffnet.' }];
+
+   42          sync: () => {
+   43:             QRSync.show();
+   44              return [{ type: 'system', text: 'QR-Code Modal geöffnet.' }];
+
+   46          setup: () => {
+   47:             SetupPanel.show();
+   48              return [{ type: 'system', text: 'Setup Panel geöffnet.' }];
+
+   51              document.getElementById('rulesPanel')?.classList.remove('hidden');
+   52:             return [{ type: 'system', text: 'Wispe-Regeln geöffnet.' }];
+   53          },
+
+   56              { type: 'system', text: 'Kategorien: Notiz, Idee, Meeting, Lead, Archiv' },
+   57:             { type: 'system', text: 'Klassifikation: Keyword-basiert + Längenanalyse' },
+   58              { type: 'system', text: 'Meeting-Modus: Kein 5-Sek-Split, bleibt ein Block' },
+
+   60          version: () => [
+   61:             { type: 'accent', text: 'Wispe™ Agent Framework v1.0.0' },
+   62              { type: 'system', text: 'DkZ™ Design System v2' },
+
+   70  
+   71:         // Tab switching
+   72          document.querySelectorAll('.console-tab').forEach(tab => {
+
+   74                  const panel = tab.dataset.panel;
+   75:                 switchTab(panel);
+   76              });
+
+   81          if (input) {
+   82:             input.addEventListener('keydown', (e) => {
+   83                  if (e.key === 'Enter') {
+   84:                     const cmd = input.value.trim().toLowerCase();
+   85                      input.value = '';
+
+   91          // ESC key global
+   92:         document.addEventListener('keydown', (e) => {
+   93              if (e.key === 'Escape') {
+
+   99  
+  100:     function show() {
+  101          const bar = document.getElementById('consoleBar');
+
+  124          if (isOpen) hide();
+  125:         else show();
+  126      }
+  127  
+  128:     function switchTab(panelName) {
+  129          document.querySelectorAll('.console-tab').forEach(t => {
+
+  161          div.className = `term-line ${type}`;
+  162:         div.innerHTML = `<span class="term-prompt">wispe™</span> ${text}`;
+  163          container.appendChild(div);
+
+  175  
+  176:     return { init, show, hide, toggle, get isOpen() { return isOpen; } };
+  177  })();
+
+src\js\modules\device-manager.js:
+   1  /* ═══════════════════════════════════════════════ */
+   2: /* WISPE™ — Device Manager (Audio Devices)        */
+   3  /* ═══════════════════════════════════════════════ */
+
+   9          try {
+  10:             const allDevices = await navigator.mediaDevices.enumerateDevices();
+  11              devices = allDevices.filter(d => d.kind === 'audioinput');
+
+  27              const name = d.label || `Mikrofon ${i + 1}`;
+  28:             const isBT = name.toLowerCase().includes('bluetooth');
+  29              const icon = isBT ? '🎧' : '🎙️';
+
+  49      function autoSelectBluetooth() {
+  50:         const bt = devices.find(d => d.label && d.label.toLowerCase().includes('bluetooth'));
+  51          if (bt) {
+
+  56  
+  57:     function show() {
+  58          const modal = document.getElementById('deviceModal');
+
+  79  
+  80:         if (btnDevice) btnDevice.addEventListener('click', show);
+  81          if (deviceClose) deviceClose.addEventListener('click', hide);
+
+  85  
+  86:     return { init, enumerate, autoSelectBluetooth, show, hide };
+  87  })();
+
+src\js\modules\mic-engine.js:
+   1  /* ═══════════════════════════════════════════════ */
+   2: /* WISPE™ — Mic Engine (Web Audio API)            */
+   3  /* ═══════════════════════════════════════════════ */
+
+  21          try {
+  22:             stream = await navigator.mediaDevices.getUserMedia(constraints);
+  23:             audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  24              const source = audioCtx.createMediaStreamSource(stream);
+
+  28              source.connect(analyser);
+  29:             dataArray = new Uint8Array(analyser.frequencyBinCount);
+  30              return true;
+
+  38          chunks = [];
+  39:         mediaRecorder = new MediaRecorder(stream);
+  40          mediaRecorder.ondataavailable = (e) => {
+
+  50      function stopRecording() {
+  51:         return new Promise((resolve) => {
+  52              if (!mediaRecorder || mediaRecorder.state === 'inactive') {
+
+  56              mediaRecorder.onstop = () => {
+  57:                 const blob = new Blob(chunks, { type: 'audio/webm' });
+  58                  isRecording = false;
+
+src\js\modules\nanobot.js:
+   1  /* ═══════════════════════════════════════════════ */
+   2: /* WISPE™ — Nanobot Auto-Classifier               */
+   3  /* ═══════════════════════════════════════════════ */
+
+   8              icon: '📋', label: 'Notiz',
+   9:             keywords: ['todo','aufgabe','merken','erledigen','nicht vergessen','einkaufen','liste','punkt','check']
+  10          },
+
+  12              icon: '💡', label: 'Idee',
+  13:             keywords: ['idee','was wäre','könnte man','vielleicht','brainstorm','kreativ','konzept','vorschlag','innovation']
+  14          },
+
+  16              icon: '🎙️', label: 'Meeting',
+  17:             keywords: ['treffen','call','besprochen','meeting','protokoll','teilnehmer','agenda','ergebnis','action item']
+  18          },
+
+  20              icon: '📊', label: 'Lead',
+  21:             keywords: ['kunde','kontakt','angebot','lead','verkauf','projekt','anfrage','interessent']
+  22          }
+
+  26          if (!text || text.length < 3) return 'notiz';
+  27:         const lower = text.toLowerCase();
+  28  
+
+  33              let score = 0;
+  34:             data.keywords.forEach(keyword => {
+  35:                 if (lower.includes(keyword)) score++;
+  36              });
+
+src\js\modules\qr-sync.js:
+   1  /* ═══════════════════════════════════════════════ */
+   2: /* WISPE™ — QR Sync Module                        */
+   3  /* ═══════════════════════════════════════════════ */
+
+   7  
+   8:     function show() {
+   9          const modal = document.getElementById('qrModal');
+
+  23          box.innerHTML = '';
+  24:         const url = window.location.href;
+  25          QRCode.toCanvas(url, {
+  26:             width: 180,
+  27              margin: 0,
+
+  41  
+  42:         if (btnQR) btnQR.addEventListener('click', show);
+  43          if (qrClose) qrClose.addEventListener('click', hide);
+
+  46  
+  47:     return { init, show, hide };
+  48  })();
+
+src\js\modules\setup.js:
+    1  /* ═══════════════════════════════════════════════ */
+    2: /* WISPE™ — Setup Panel Logic                     */
+    3  /* ═══════════════════════════════════════════════ */
+
+    5  const SetupPanel = (() => {
+    6:     const STORAGE_KEY = 'wispe_config';
+    7  
+
+   12  
+   13:         if (btnSetup) btnSetup.addEventListener('click', show);
+   14          if (setupClose) setupClose.addEventListener('click', hide);
+   15          if (btnOpenFull) btnOpenFull.addEventListener('click', () => {
+   16:             show();
+   17              ConsoleBar.hide();
+
+   51  
+   52:     function show() {
+   53          const panel = document.getElementById('setupPanel');
+
+   56              panel.style.animation = 'none';
+   57:             panel.offsetHeight; // reflow
+   58              panel.style.animation = '';
+
+   69          if (panel) {
+   70:             if (panel.classList.contains('hidden')) show();
+   71              else hide();
+
+  127              const fakeToken = 'ya29.' + Array.from({ length: 20 }, () =>
+  128:                 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'
+  129                      [Math.floor(Math.random() * 62)]
+
+  205  
+  206:     return { init, show, hide, toggle };
+  207  })();
